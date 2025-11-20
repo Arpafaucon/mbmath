@@ -1,0 +1,23 @@
+[project]
+name = "mbmath"
+version = "0.1.0"
+description = "Support library for math teachers, providing tools for teaching and learning mathematics."
+readme = "README.md"
+license = { text = "MIT" }
+dependencies = [
+    "matplotlib",
+    "scipy"
+]
+requires-python = ">=3.7"
+
+[project.optional-dependencies]
+dev = [
+    "pytest",
+    "pip-tools",
+    "pytest-cov",
+    "coverage"
+]
+
+[build-system]
+requires = ["flit_core >=3.2,<4"]
+build-backend = "flit_core.buildapi"
